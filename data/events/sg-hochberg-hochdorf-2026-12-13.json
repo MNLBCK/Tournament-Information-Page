@@ -1,0 +1,187 @@
+{
+  "event": {
+    "name": "Turnier der SG Hochberg/Hochdorf in der Bürgerhalle",
+    "date": "2026-12-13",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "location": "Bürgerhalle Hochberg, Waldallee 21, 71686 Remseck am Neckar",
+    "durationMinutes": 10
+  },
+  "organizer": {
+    "name": "SG Hochberg/Hochdorf",
+    "logo": {
+      "url": "images/hosts/sg-hochberg-hochdorf.png",
+      "alt": "Gastgeberlogo der SG Hochberg/Hochdorf"
+    }
+  },
+  "quickInfo": [
+    "6 Mannschaften in 2 Gruppen (A und B), jeweils 3 Mannschaften und 6 Spiele.",
+    "12 Spiele à 10 Minuten. Erster Anstoß um 10:00 Uhr, letzter Anstoß um 11:50 Uhr.",
+    "Platzierung nach Punkten, Tordifferenz, erzielten Toren und direktem Vergleich."
+  ],
+  "trainerMeeting": {},
+  "awardCeremony": {},
+  "catering": {
+    "offerings": []
+  },
+  "directions": {
+    "address": "Bürgerhalle Hochberg\nWaldallee 21\n71686 Remseck am Neckar"
+  },
+  "fieldLayout": {
+    "title": "Bürgerhalle Hochberg",
+    "summary": "Im Spielplan ist keine Spielfeldnummer angegeben.",
+    "fields": []
+  },
+  "matches": [
+    {
+      "time": "10:00",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      },
+      "away": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/1"
+      }
+    },
+    {
+      "time": "10:10",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      },
+      "away": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/2"
+      }
+    },
+    {
+      "time": "10:20",
+      "group": "Gruppe A",
+      "home": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 1"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      }
+    },
+    {
+      "time": "10:30",
+      "group": "Gruppe B",
+      "home": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 2"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      }
+    },
+    {
+      "time": "10:40",
+      "group": "Gruppe A",
+      "home": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/1"
+      },
+      "away": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 1"
+      }
+    },
+    {
+      "time": "10:50",
+      "group": "Gruppe B",
+      "home": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/2"
+      },
+      "away": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 2"
+      }
+    },
+    {
+      "time": "11:00",
+      "group": "Gruppe A",
+      "home": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/1"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      }
+    },
+    {
+      "time": "11:10",
+      "group": "Gruppe B",
+      "home": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/2"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      }
+    },
+    {
+      "time": "11:20",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      },
+      "away": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 1"
+      }
+    },
+    {
+      "time": "11:30",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      },
+      "away": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 2"
+      }
+    },
+    {
+      "time": "11:40",
+      "group": "Gruppe A",
+      "home": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 1"
+      },
+      "away": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/1"
+      }
+    },
+    {
+      "time": "11:50",
+      "group": "Gruppe B",
+      "home": {
+        "club": "TV Aldingen",
+        "team": "TV Aldingen 2"
+      },
+      "away": {
+        "club": "TSV Schwaikheim",
+        "team": "TSV Schwaikheim 18/2"
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "group": "Alle Gruppen",
+      "url": "https://www.meinturnierplan.de/c/7mqdpsr6/"
+    }
+  ]
+}
