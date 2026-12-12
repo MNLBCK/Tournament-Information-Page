@@ -1,0 +1,259 @@
+{
+  "event": {
+    "name": "Turnier der SG Hochberg/Hochdorf in der Bürgerhalle",
+    "date": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "13:00",
+    "location": "Bürgerhalle Hochberg, Waldallee 21, 71686 Remseck am Neckar",
+    "durationMinutes": 10
+  },
+  "organizer": {
+    "name": "SG Hochberg/Hochdorf",
+    "logo": {
+      "url": "images/hosts/sg-hochberg-hochdorf.png",
+      "alt": "Gastgeberlogo der SG Hochberg/Hochdorf"
+    }
+  },
+  "quickInfo": [
+    "9 Mannschaften in 3 Gruppen (A, B und C), jeweils 3 Mannschaften und 6 Spiele.",
+    "18 Spiele à 10 Minuten. Erster Anstoß um 10:00 Uhr, letzter Anstoß um 12:50 Uhr.",
+    "Platzierung nach Punkten, Tordifferenz, erzielten Toren und direktem Vergleich."
+  ],
+  "trainerMeeting": {},
+  "awardCeremony": {},
+  "catering": {
+    "offerings": []
+  },
+  "directions": {
+    "address": "Bürgerhalle Hochberg\nWaldallee 21\n71686 Remseck am Neckar"
+  },
+  "fieldLayout": {
+    "title": "Bürgerhalle Hochberg",
+    "summary": "Im Spielplan ist keine Spielfeldnummer angegeben.",
+    "fields": []
+  },
+  "matches": [
+    {
+      "time": "10:00",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 1"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      }
+    },
+    {
+      "time": "10:10",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 2"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      }
+    },
+    {
+      "time": "10:20",
+      "group": "Gruppe C",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 3"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 3"
+      }
+    },
+    {
+      "time": "10:30",
+      "group": "Gruppe A",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 1"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 1"
+      }
+    },
+    {
+      "time": "10:40",
+      "group": "Gruppe B",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 2"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 2"
+      }
+    },
+    {
+      "time": "10:50",
+      "group": "Gruppe C",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 3"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 3"
+      }
+    },
+    {
+      "time": "11:00",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 1"
+      }
+    },
+    {
+      "time": "11:10",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 2"
+      }
+    },
+    {
+      "time": "11:20",
+      "group": "Gruppe C",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 3"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 3"
+      }
+    },
+    {
+      "time": "11:30",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 1"
+      }
+    },
+    {
+      "time": "11:40",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 2"
+      }
+    },
+    {
+      "time": "11:50",
+      "group": "Gruppe C",
+      "home": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 3"
+      },
+      "away": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 3"
+      }
+    },
+    {
+      "time": "12:00",
+      "group": "Gruppe A",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 1"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 1"
+      }
+    },
+    {
+      "time": "12:10",
+      "group": "Gruppe B",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 2"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 2"
+      }
+    },
+    {
+      "time": "12:20",
+      "group": "Gruppe C",
+      "home": {
+        "club": "SV Poppenweiler",
+        "team": "SV Poppenweiler 3"
+      },
+      "away": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 3"
+      }
+    },
+    {
+      "time": "12:30",
+      "group": "Gruppe A",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 1"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 1"
+      }
+    },
+    {
+      "time": "12:40",
+      "group": "Gruppe B",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 2"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 2"
+      }
+    },
+    {
+      "time": "12:50",
+      "group": "Gruppe C",
+      "home": {
+        "club": "DJK Ludwigsburg",
+        "team": "DJK Ludwigsburg 3"
+      },
+      "away": {
+        "club": "SG Hochberg/Hochdorf",
+        "team": "SG Hochberg/Hochdorf 3"
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "group": "Alle Gruppen",
+      "url": "https://www.meinturnierplan.de/c/glwizmqx/"
+    }
+  ]
+}
